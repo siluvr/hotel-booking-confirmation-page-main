@@ -1,0 +1,139 @@
+body {
+    font-family: "DM Sans", sans-serif;
+}
+
+h1, h2, h3 {
+    font-family: "Fraunces", serif;
+}
+
+code, .mono {
+    font-family: "DM Mono", monospace;
+}
+
+.side-bar-container {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: min(20rem, 85vw);
+    height: 100dvh;
+    margin-bottom: 0 auto;
+
+    padding: 1.5rem;
+    box-sizing: border-box;
+
+    overflow-y: auto;
+    z-index: 100;
+    border-right: 1px solid #e6dfd5;
+}
+
+
+#logo {
+    width: clamp(7rem, 12vw, 10rem);
+    height: auto;
+}
+
+.logo-border {
+    border-bottom: 1px solid #e6dfd5;
+}
+
+.nav-list {
+    margin-top: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.nav-item a {
+    text-decoration: none;
+    color: hsl(33, 22%, 20%);
+    font-weight: 500;
+}
+
+.nav-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.nav-item a:hover {
+    color: hsl(33, 17%, 41%)
+}
+
+.nav-item-notif a {
+    text-decoration: none;
+    color: hsl(33, 15%, 15%);
+    font-weight: 600;
+}
+
+.nav-item-notif {
+    display: flex;
+    align-items: center;
+    
+    gap: 0.5rem;
+    width: 100%;
+}
+
+.nav-item-notif span {
+    
+    background-color: hsl(15, 69%, 37%);
+    color: hsl(0, 0%, 100%);
+
+    padding-left: 7px;
+    padding-right: 7px;
+
+    margin-left: auto;
+    border-radius: 30px;
+    font-size: small;
+}
+
+.weather-container {
+    margin-top: 14.5rem;
+    position: relative;
+    min-height: 5rem;
+
+    box-sizing: border-box;
+    padding: 0rem 2rem;
+    margin-bottom: 1.5rem;
+
+    background-color: hsl(44, 84%, 75%);
+    overflow: hidden;
+    border-radius: 20px;
+
+    font-size: 15px;
+    font-weight: 400;
+    color: hsl(32, 20%, 29%);
+}
+
+.corner-image {
+    position: absolute;
+    top: -1rem;
+    left: 13rem;
+    width: 5.5rem;
+    height: auto;
+}
+
+
+#temp {
+    font-weight: 600;
+    font-size: 2rem;
+    color: hsl(33, 15%, 15%);
+    font-family: "Fraunces", serif;
+}
+
+.border-weather {
+    border-bottom:  1px solid #e6dfd5;
+}
+
+.footer-info {
+    color: hsl(33, 17%, 41%);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+
+
